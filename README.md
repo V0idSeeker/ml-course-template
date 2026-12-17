@@ -1,4 +1,4 @@
-# ML course template
+# Lanternkeep course template
 
 This repo holds the starter files for each stage of the course. It never contains
 hidden tests, reference solutions or rubrics.
@@ -6,7 +6,7 @@ hidden tests, reference solutions or rubrics.
 ## How to submit
 
 1. [Install the course GitHub App](https://github.com/apps/ml-platform-grader/installations/new)
-   on this repo. The platform needs it to run the grader and to post a check run on your
+   on this repo. Lanternkeep (https://lanternkeep-app.vercel.app) needs it to run the grader and to post a check run on your
    commit. Then enter this repo in your profile on the course site.
 2. Edit the files under `stages/<stage-id>/`. Keep the given file names and function
    signatures; the hidden tests import them.
